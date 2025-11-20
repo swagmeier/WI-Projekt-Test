@@ -132,7 +132,7 @@ def init_session_state():
 # Login-View
 # --------------------------
 def login_view():
-    st.title("👓 Optiker Lernchatbot")
+    st.title("Optik Meyer Lernsystem")
     st.subheader("Login")
 
     with st.form("login_form"):
