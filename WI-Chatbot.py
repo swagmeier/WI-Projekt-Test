@@ -12,6 +12,7 @@ USERS = {
     "anna": "geheim",
     "christian": "test123",
     "jakob": "start456",
+    "melanie": "optik123",
 }
 
 # --------------------------
